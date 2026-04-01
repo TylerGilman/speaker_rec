@@ -1,0 +1,11 @@
+speechbrain==1.0.3
+torch==2.5.1
+torchaudio==2.5.1
+numpy
+soundfile
+requests
+fastapi
+uvicorn
+yt-dlp
+pyannote.audio>=3.1,<4
+python-dotenv
