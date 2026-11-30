@@ -6,6 +6,8 @@ soundfile
 requests
 fastapi
 uvicorn
+python-multipart
+websockets
 yt-dlp
 pyannote.audio>=3.1,<4
 python-dotenv
